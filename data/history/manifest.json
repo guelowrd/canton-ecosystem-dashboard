@@ -1,5 +1,18 @@
 [
   {
+    "file": "snapshot-2026-11-30_0717.json",
+    "lastUpdated": "2026-11-30T07:17:38.589Z",
+    "tvlUsd": 332.5733,
+    "ccPriceUsd": null,
+    "topApp": null,
+    "appRewardsShareOfMinting": null,
+    "activeValidators": null,
+    "signals": {
+      "newApps": [],
+      "newData": []
+    }
+  },
+  {
     "file": "snapshot-2026-11-29_0636.json",
     "lastUpdated": "2026-11-29T06:36:21.771Z",
     "tvlUsd": 525.5479999999999,
@@ -107,19 +120,6 @@
     "file": "snapshot-2026-11-21_0624.json",
     "lastUpdated": "2026-11-21T06:24:44.397Z",
     "tvlUsd": 700.442,
-    "ccPriceUsd": null,
-    "topApp": null,
-    "appRewardsShareOfMinting": null,
-    "activeValidators": null,
-    "signals": {
-      "newApps": [],
-      "newData": []
-    }
-  },
-  {
-    "file": "snapshot-2026-11-20_0634.json",
-    "lastUpdated": "2026-11-20T06:34:00.690Z",
-    "tvlUsd": 717.5094,
     "ccPriceUsd": null,
     "topApp": null,
     "appRewardsShareOfMinting": null,
