@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-11-21T06:24:44.397Z",
+  "lastUpdated": "2026-12-01T15:12:57.363Z",
   "cantonCoinPriceUsd": null,
   "networkHealth": {
-    "totalTvlUsd": 700.442,
+    "totalTvlUsd": 69.57169999999999,
     "volume30dUsd": null,
     "featuredApps": null,
     "trackedApps": 5,
@@ -36,7 +36,7 @@
       "id": "tradecraft",
       "name": "Tradecraft",
       "dataAvailability": "error",
-      "error": "https://api.tradecraft.fi/v1/volume/CC/USDCx: 403 Forbidden"
+      "error": "https://api.tradecraft.fi/v1/volume/CC/CBTC: 403 Forbidden"
     },
     {
       "id": "unhedged",
@@ -45,21 +45,26 @@
       "appCategory": "Prediction Markets",
       "transparency": "transparent",
       "dataAvailability": "full",
-      "totalMarkets": 164322,
-      "activeMarkets": 95,
-      "endedMarkets": 0,
-      "resolvedMarkets": 163941,
-      "totalActivePoolUsd": 700.442,
+      "totalMarkets": 181434,
+      "activeMarkets": 92,
+      "endedMarkets": 1,
+      "resolvedMarkets": 181050,
+      "totalActivePoolUsd": 69.57169999999999,
       "totalActiveBets": 0,
       "categories": {
         "crypto": {
           "count": 12,
-          "poolUsd": 527.99,
+          "poolUsd": 45.08,
           "bets": 0
         },
-        "sports": {
-          "count": 66,
-          "poolUsd": 52.805,
+        "guild": {
+          "count": 2,
+          "poolUsd": 0,
+          "bets": 0
+        },
+        "esports": {
+          "count": 29,
+          "poolUsd": 0,
           "bets": 0
         },
         "compute": {
@@ -67,52 +72,52 @@
           "poolUsd": 0,
           "bets": 0
         },
+        "sports": {
+          "count": 46,
+          "poolUsd": 24.4917,
+          "bets": 0
+        },
         "fandom": {
           "count": 1,
           "poolUsd": 0,
-          "bets": 0
-        },
-        "esports": {
-          "count": 14,
-          "poolUsd": 119.647,
           "bets": 0
         }
       },
       "topMarkets": [
         {
-          "question": "Power Rangers vs Team Synapse — Series Winner",
-          "category": "esports",
-          "totalPool": 119.647,
-          "betCount": 0,
-          "endTime": "2026-11-21T13:55:00.000Z"
-        },
-        {
-          "question": "BTC Up or Down - 15 Min",
-          "category": "crypto",
-          "totalPool": 111.25,
-          "betCount": 0,
-          "endTime": "2026-11-21T06:30:00.000Z"
-        },
-        {
           "question": "BTC Up or Down - 5 Min",
           "category": "crypto",
-          "totalPool": 110.28,
+          "totalPool": 33.98,
           "betCount": 0,
-          "endTime": "2026-11-21T06:25:00.000Z"
+          "endTime": "2026-12-01T15:15:00.000Z"
         },
         {
-          "question": "SOL Up or Down - 5 Min",
-          "category": "crypto",
-          "totalPool": 50.75,
+          "question": "FC Tokyo vs Kawasaki Frontale",
+          "category": "sports",
+          "totalPool": 9.8119,
           "betCount": 0,
-          "endTime": "2026-11-21T06:25:00.000Z"
+          "endTime": "2026-12-04T08:30:00.000Z"
         },
         {
-          "question": "ETH Up or Down - 15 Min",
-          "category": "crypto",
-          "totalPool": 49.47,
+          "question": "Chiba vs Kashima Antlers",
+          "category": "sports",
+          "totalPool": 4.909,
           "betCount": 0,
-          "endTime": "2026-11-21T06:30:00.000Z"
+          "endTime": "2026-12-05T03:00:00.000Z"
+        },
+        {
+          "question": "Cerezo Osaka vs Mito",
+          "category": "sports",
+          "totalPool": 4.8958,
+          "betCount": 0,
+          "endTime": "2026-12-05T05:00:00.000Z"
+        },
+        {
+          "question": "Los Angeles Rams vs Kansas City Chiefs",
+          "category": "sports",
+          "totalPool": 4.875,
+          "betCount": 0,
+          "endTime": "2026-12-04T00:15:00.000Z"
         }
       ]
     },
