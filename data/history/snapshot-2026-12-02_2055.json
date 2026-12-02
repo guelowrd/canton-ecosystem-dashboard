@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-11-22T05:56:05.742Z",
+  "lastUpdated": "2026-12-02T20:55:15.572Z",
   "cantonCoinPriceUsd": null,
   "networkHealth": {
-    "totalTvlUsd": 761.9114000000001,
+    "totalTvlUsd": 73.3211,
     "volume30dUsd": null,
     "featuredApps": null,
     "trackedApps": 5,
@@ -36,7 +36,7 @@
       "id": "tradecraft",
       "name": "Tradecraft",
       "dataAvailability": "error",
-      "error": "https://api.tradecraft.fi/v1/volume/CC/USDCx: 403 Forbidden"
+      "error": "https://api.tradecraft.fi/v1/pools: 403 Forbidden"
     },
     {
       "id": "unhedged",
@@ -45,16 +45,26 @@
       "appCategory": "Prediction Markets",
       "transparency": "transparent",
       "dataAvailability": "full",
-      "totalMarkets": 165863,
-      "activeMarkets": 77,
-      "endedMarkets": 0,
-      "resolvedMarkets": 165491,
-      "totalActivePoolUsd": 761.9114000000001,
+      "totalMarkets": 183481,
+      "activeMarkets": 80,
+      "endedMarkets": 1,
+      "resolvedMarkets": 183101,
+      "totalActivePoolUsd": 73.3211,
       "totalActiveBets": 0,
       "categories": {
         "crypto": {
           "count": 12,
-          "poolUsd": 442.59,
+          "poolUsd": 4.9755,
+          "bets": 0
+        },
+        "esports": {
+          "count": 18,
+          "poolUsd": 37.9677,
+          "bets": 0
+        },
+        "guild": {
+          "count": 2,
+          "poolUsd": 0.9792,
           "bets": 0
         },
         "compute": {
@@ -62,14 +72,9 @@
           "poolUsd": 0,
           "bets": 0
         },
-        "esports": {
-          "count": 9,
-          "poolUsd": 4.9104,
-          "bets": 0
-        },
         "sports": {
-          "count": 53,
-          "poolUsd": 314.411,
+          "count": 45,
+          "poolUsd": 29.398699999999998,
           "bets": 0
         },
         "fandom": {
@@ -80,39 +85,39 @@
       },
       "topMarkets": [
         {
-          "question": "Utah Jazz vs Dallas Mavericks",
-          "category": "sports",
-          "totalPool": 243.5491,
+          "question": "Butterfly vs mouz NXT — Series Winner",
+          "category": "esports",
+          "totalPool": 37.9677,
           "betCount": 0,
-          "endTime": "2026-11-22T23:00:00.000Z"
+          "endTime": "2026-12-02T17:55:00.000Z"
         },
         {
-          "question": "BTC Up or Down - 15 Min",
-          "category": "crypto",
-          "totalPool": 79.39,
+          "question": "FC Tokyo vs Kawasaki Frontale",
+          "category": "sports",
+          "totalPool": 14.7189,
           "betCount": 0,
-          "endTime": "2026-11-22T06:00:00.000Z"
+          "endTime": "2026-12-04T08:30:00.000Z"
         },
         {
           "question": "BTC Up or Down - 1 Hour",
           "category": "crypto",
-          "totalPool": 65.08,
+          "totalPool": 4.9755,
           "betCount": 0,
-          "endTime": "2026-11-22T06:00:00.000Z"
+          "endTime": "2026-12-02T21:00:00.000Z"
         },
         {
-          "question": "ETH Up or Down - 1 Hour",
-          "category": "crypto",
-          "totalPool": 53.11,
-          "betCount": 0,
-          "endTime": "2026-11-22T06:00:00.000Z"
-        },
-        {
-          "question": "Carolina Panthers vs Baltimore Ravens",
+          "question": "Chiba vs Kashima Antlers",
           "category": "sports",
-          "totalPool": 45.9483,
+          "totalPool": 4.909,
           "betCount": 0,
-          "endTime": "2026-11-22T17:00:00.000Z"
+          "endTime": "2026-12-05T03:00:00.000Z"
+        },
+        {
+          "question": "Cerezo Osaka vs Mito",
+          "category": "sports",
+          "totalPool": 4.8958,
+          "betCount": 0,
+          "endTime": "2026-12-05T05:00:00.000Z"
         }
       ]
     },
