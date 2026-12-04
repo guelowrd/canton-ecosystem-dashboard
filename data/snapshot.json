@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-02T20:55:15.572Z",
+  "lastUpdated": "2026-12-04T00:34:05.925Z",
   "cantonCoinPriceUsd": null,
   "networkHealth": {
-    "totalTvlUsd": 73.3211,
+    "totalTvlUsd": 464.5846,
     "volume30dUsd": null,
     "featuredApps": null,
     "trackedApps": 5,
@@ -36,7 +36,7 @@
       "id": "tradecraft",
       "name": "Tradecraft",
       "dataAvailability": "error",
-      "error": "https://api.tradecraft.fi/v1/pools: 403 Forbidden"
+      "error": "https://api.tradecraft.fi/v1/volume/CC/CBTC: 403 Forbidden"
     },
     {
       "id": "unhedged",
@@ -45,36 +45,36 @@
       "appCategory": "Prediction Markets",
       "transparency": "transparent",
       "dataAvailability": "full",
-      "totalMarkets": 183481,
-      "activeMarkets": 80,
+      "totalMarkets": 185416,
+      "activeMarkets": 90,
       "endedMarkets": 1,
-      "resolvedMarkets": 183101,
-      "totalActivePoolUsd": 73.3211,
+      "resolvedMarkets": 185038,
+      "totalActivePoolUsd": 464.5846,
       "totalActiveBets": 0,
       "categories": {
         "crypto": {
           "count": 12,
-          "poolUsd": 4.9755,
+          "poolUsd": 397.19,
           "bets": 0
         },
         "esports": {
-          "count": 18,
-          "poolUsd": 37.9677,
+          "count": 35,
+          "poolUsd": 0.5255,
           "bets": 0
         },
         "guild": {
           "count": 2,
-          "poolUsd": 0.9792,
+          "poolUsd": 6.9174,
           "bets": 0
         },
         "compute": {
           "count": 2,
-          "poolUsd": 0,
+          "poolUsd": 8.8949,
           "bets": 0
         },
         "sports": {
-          "count": 45,
-          "poolUsd": 29.398699999999998,
+          "count": 38,
+          "poolUsd": 51.056799999999996,
           "bets": 0
         },
         "fandom": {
@@ -85,39 +85,39 @@
       },
       "topMarkets": [
         {
-          "question": "Butterfly vs mouz NXT — Series Winner",
-          "category": "esports",
-          "totalPool": 37.9677,
+          "question": "BTC Up or Down - 5 Min",
+          "category": "crypto",
+          "totalPool": 60.48,
           "betCount": 0,
-          "endTime": "2026-12-02T17:55:00.000Z"
+          "endTime": "2026-12-04T00:35:00.000Z"
         },
         {
-          "question": "FC Tokyo vs Kawasaki Frontale",
-          "category": "sports",
-          "totalPool": 14.7189,
+          "question": "ETH Up or Down - 5 Min",
+          "category": "crypto",
+          "totalPool": 59.74,
           "betCount": 0,
-          "endTime": "2026-12-04T08:30:00.000Z"
+          "endTime": "2026-12-04T00:35:00.000Z"
         },
         {
           "question": "BTC Up or Down - 1 Hour",
           "category": "crypto",
-          "totalPool": 4.9755,
+          "totalPool": 58.94,
           "betCount": 0,
-          "endTime": "2026-12-02T21:00:00.000Z"
+          "endTime": "2026-12-04T01:00:00.000Z"
         },
         {
-          "question": "Chiba vs Kashima Antlers",
-          "category": "sports",
-          "totalPool": 4.909,
+          "question": "CC Up or Down - 5 Min",
+          "category": "crypto",
+          "totalPool": 58.19,
           "betCount": 0,
-          "endTime": "2026-12-05T03:00:00.000Z"
+          "endTime": "2026-12-04T00:35:00.000Z"
         },
         {
-          "question": "Cerezo Osaka vs Mito",
-          "category": "sports",
-          "totalPool": 4.8958,
+          "question": "SOL Up or Down - 5 Min",
+          "category": "crypto",
+          "totalPool": 43.89,
           "betCount": 0,
-          "endTime": "2026-12-05T05:00:00.000Z"
+          "endTime": "2026-12-04T00:35:00.000Z"
         }
       ]
     },
