@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-11-26T07:39:37.255Z",
+  "lastUpdated": "2026-12-07T07:15:04.152Z",
   "cantonCoinPriceUsd": null,
   "networkHealth": {
-    "totalTvlUsd": 621.4336999999999,
+    "totalTvlUsd": 36.23,
     "volume30dUsd": null,
     "featuredApps": null,
     "trackedApps": 5,
@@ -36,7 +36,7 @@
       "id": "tradecraft",
       "name": "Tradecraft",
       "dataAvailability": "error",
-      "error": "https://api.tradecraft.fi/v1/pools: 403 Forbidden"
+      "error": "https://api.tradecraft.fi/v1/volume/CC/USDCx: 403 Forbidden"
     },
     {
       "id": "unhedged",
@@ -45,39 +45,34 @@
       "appCategory": "Prediction Markets",
       "transparency": "transparent",
       "dataAvailability": "full",
-      "totalMarkets": 172657,
-      "activeMarkets": 103,
-      "endedMarkets": 1,
-      "resolvedMarkets": 172266,
-      "totalActivePoolUsd": 621.4336999999999,
+      "totalMarkets": 190968,
+      "activeMarkets": 112,
+      "endedMarkets": 2,
+      "resolvedMarkets": 190558,
+      "totalActivePoolUsd": 36.23,
       "totalActiveBets": 0,
       "categories": {
         "crypto": {
           "count": 12,
-          "poolUsd": 488.13,
-          "bets": 0
-        },
-        "esports": {
-          "count": 29,
-          "poolUsd": 86.78,
+          "poolUsd": 36.23,
           "bets": 0
         },
         "sports": {
-          "count": 55,
+          "count": 26,
+          "poolUsd": 0,
+          "bets": 0
+        },
+        "esports": {
+          "count": 59,
           "poolUsd": 0,
           "bets": 0
         },
         "guild": {
-          "count": 1,
-          "poolUsd": 46.5237,
-          "bets": 0
-        },
-        "compute": {
           "count": 2,
           "poolUsd": 0,
           "bets": 0
         },
-        "fandom": {
+        "compute": {
           "count": 1,
           "poolUsd": 0,
           "bets": 0
@@ -85,39 +80,39 @@
       },
       "topMarkets": [
         {
+          "question": "ETH Up or Down - 1 Hour",
+          "category": "crypto",
+          "totalPool": 12.32,
+          "betCount": 0,
+          "endTime": "2026-12-07T08:00:00.000Z"
+        },
+        {
+          "question": "SOL Up or Down - 1 Hour",
+          "category": "crypto",
+          "totalPool": 9.12,
+          "betCount": 0,
+          "endTime": "2026-12-07T08:00:00.000Z"
+        },
+        {
+          "question": "CC Up or Down - 1 Hour",
+          "category": "crypto",
+          "totalPool": 8.85,
+          "betCount": 0,
+          "endTime": "2026-12-07T08:00:00.000Z"
+        },
+        {
+          "question": "BTC Up or Down - 1 Hour",
+          "category": "crypto",
+          "totalPool": 5.94,
+          "betCount": 0,
+          "endTime": "2026-12-07T08:00:00.000Z"
+        },
+        {
           "question": "SOL Up or Down - 5 Min",
           "category": "crypto",
-          "totalPool": 86.79,
+          "totalPool": 0,
           "betCount": 0,
-          "endTime": "2026-11-26T07:40:00.000Z"
-        },
-        {
-          "question": "Quintessence vs SAW Youngsters — Series Winner",
-          "category": "esports",
-          "totalPool": 75.98,
-          "betCount": 0,
-          "endTime": "2026-11-26T08:55:00.000Z"
-        },
-        {
-          "question": "BTC Up or Down - 5 Min",
-          "category": "crypto",
-          "totalPool": 75.42,
-          "betCount": 0,
-          "endTime": "2026-11-26T07:40:00.000Z"
-        },
-        {
-          "question": "BTC Up or Down - 15 Min",
-          "category": "crypto",
-          "totalPool": 59.65,
-          "betCount": 0,
-          "endTime": "2026-11-26T07:45:00.000Z"
-        },
-        {
-          "question": "Will $HAPPY’s market cap close above $18,235.74?",
-          "category": "guild",
-          "totalPool": 46.5237,
-          "betCount": 0,
-          "endTime": "2026-11-26T14:00:00.000Z"
+          "endTime": "2026-12-07T07:20:00.000Z"
         }
       ]
     },
