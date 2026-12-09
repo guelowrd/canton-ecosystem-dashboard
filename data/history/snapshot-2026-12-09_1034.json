@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-11-28T07:05:20.790Z",
+  "lastUpdated": "2026-12-09T10:34:19.542Z",
   "cantonCoinPriceUsd": null,
   "networkHealth": {
-    "totalTvlUsd": 165.9455,
+    "totalTvlUsd": 460.5179,
     "volume30dUsd": null,
     "featuredApps": null,
     "trackedApps": 5,
@@ -45,79 +45,69 @@
       "appCategory": "Prediction Markets",
       "transparency": "transparent",
       "dataAvailability": "full",
-      "totalMarkets": 175937,
-      "activeMarkets": 106,
-      "endedMarkets": 2,
-      "resolvedMarkets": 175538,
-      "totalActivePoolUsd": 165.9455,
+      "totalMarkets": 194523,
+      "activeMarkets": 108,
+      "endedMarkets": 3,
+      "resolvedMarkets": 194121,
+      "totalActivePoolUsd": 460.5179,
       "totalActiveBets": 0,
       "categories": {
         "crypto": {
           "count": 12,
-          "poolUsd": 76.83000000000001,
+          "poolUsd": 450.66,
           "bets": 0
         },
         "esports": {
-          "count": 31,
-          "poolUsd": 73.55,
+          "count": 41,
+          "poolUsd": 0,
           "bets": 0
         },
         "sports": {
-          "count": 53,
-          "poolUsd": 0,
-          "bets": 0
-        },
-        "guild": {
-          "count": 1,
-          "poolUsd": 15.5655,
-          "bets": 0
-        },
-        "fandom": {
-          "count": 1,
-          "poolUsd": 0,
+          "count": 46,
+          "poolUsd": 9.8579,
           "bets": 0
         },
         "compute": {
-          "count": 2,
+          "count": 1,
           "poolUsd": 0,
           "bets": 0
         }
       },
       "topMarkets": [
         {
-          "question": "BTC Up or Down - 15 Min",
+          "question": "BTC Up or Down - 5 Min",
           "category": "crypto",
-          "totalPool": 45.63,
+          "totalPool": 80.37,
           "betCount": 0,
-          "endTime": "2026-11-28T07:15:00.000Z"
+          "endTime": "2026-12-09T10:35:00.000Z"
         },
         {
-          "question": "Glitch vs Ryvex — Series Winner",
-          "category": "esports",
-          "totalPool": 34.98,
-          "betCount": 0,
-          "endTime": "2026-11-29T11:25:00.000Z"
-        },
-        {
-          "question": "EAC vs Fortress — Series Winner",
-          "category": "esports",
-          "totalPool": 31.21,
-          "betCount": 0,
-          "endTime": "2026-11-29T11:25:00.000Z"
-        },
-        {
-          "question": "SOL Up or Down - 15 Min",
+          "question": "BTC Up or Down - 1 Hour",
           "category": "crypto",
-          "totalPool": 19.67,
+          "totalPool": 75.11,
           "betCount": 0,
-          "endTime": "2026-11-28T07:15:00.000Z"
+          "endTime": "2026-12-09T11:00:00.000Z"
         },
         {
-          "question": "Will $HAPPY’s market cap close above $24593.52?",
-          "category": "guild",
-          "totalPool": 15.5655,
+          "question": "ETH Up or Down - 5 Min",
+          "category": "crypto",
+          "totalPool": 60.95,
           "betCount": 0,
-          "endTime": "2026-11-28T14:00:00.000Z"
+          "endTime": "2026-12-09T10:35:00.000Z"
+        },
+        {
+          "question": "SOL Up or Down - 5 Min",
+          "category": "crypto",
+          "totalPool": 44.37,
+          "betCount": 0,
+          "endTime": "2026-12-09T10:35:00.000Z"
+        },
+        {
+          "question": "ETH Up or Down - 1 Hour",
+          "category": "crypto",
+          "totalPool": 44.23,
+          "betCount": 0,
+          "endTime": "2026-12-09T11:00:00.000Z"
         }
       ]
     },
