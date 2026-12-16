@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-06T06:44:28.911Z",
+  "lastUpdated": "2026-12-16T11:27:38.321Z",
   "cantonCoinPriceUsd": null,
   "networkHealth": {
-    "totalTvlUsd": 766.1728999999999,
+    "totalTvlUsd": 587.9827,
     "volume30dUsd": null,
     "featuredApps": null,
     "trackedApps": 5,
@@ -30,13 +30,13 @@
       "id": "cc-explorer",
       "name": "CC Explorer",
       "dataAvailability": "error",
-      "error": "https://api.ccexplorer.io/api/updates?limit=50000&offset=0: 403 Forbidden"
+      "error": "fetch failed"
     },
     {
       "id": "tradecraft",
       "name": "Tradecraft",
       "dataAvailability": "error",
-      "error": "https://api.tradecraft.fi/v1/pools: 403 Forbidden"
+      "error": "https://api.tradecraft.fi/v1/volume/CC/USDCx: 403 Forbidden"
     },
     {
       "id": "unhedged",
@@ -45,39 +45,29 @@
       "appCategory": "Prediction Markets",
       "transparency": "transparent",
       "dataAvailability": "full",
-      "totalMarkets": 189190,
-      "activeMarkets": 70,
-      "endedMarkets": 2,
-      "resolvedMarkets": 188826,
-      "totalActivePoolUsd": 766.1728999999999,
+      "totalMarkets": 206209,
+      "activeMarkets": 136,
+      "endedMarkets": 1,
+      "resolvedMarkets": 205772,
+      "totalActivePoolUsd": 587.9827,
       "totalActiveBets": 0,
       "categories": {
         "crypto": {
           "count": 12,
-          "poolUsd": 744.5147999999999,
+          "poolUsd": 563.48,
+          "bets": 0
+        },
+        "esports": {
+          "count": 50,
+          "poolUsd": 24.502699999999997,
           "bets": 0
         },
         "sports": {
-          "count": 40,
-          "poolUsd": 21.658099999999997,
-          "bets": 0
-        },
-        "guild": {
-          "count": 2,
+          "count": 37,
           "poolUsd": 0,
           "bets": 0
         },
         "compute": {
-          "count": 2,
-          "poolUsd": 0,
-          "bets": 0
-        },
-        "esports": {
-          "count": 13,
-          "poolUsd": 0,
-          "bets": 0
-        },
-        "fandom": {
           "count": 1,
           "poolUsd": 0,
           "bets": 0
@@ -87,37 +77,37 @@
         {
           "question": "BTC Up or Down - 15 Min",
           "category": "crypto",
-          "totalPool": 168.59,
+          "totalPool": 114.2,
           "betCount": 0,
-          "endTime": "2026-12-06T06:45:00.000Z"
-        },
-        {
-          "question": "BTC Up or Down - 1 Hour",
-          "category": "crypto",
-          "totalPool": 91.73,
-          "betCount": 0,
-          "endTime": "2026-12-06T07:00:00.000Z"
+          "endTime": "2026-12-16T11:30:00.000Z"
         },
         {
           "question": "BTC Up or Down - 5 Min",
           "category": "crypto",
-          "totalPool": 71.9,
+          "totalPool": 82.05,
           "betCount": 0,
-          "endTime": "2026-12-06T06:45:00.000Z"
-        },
-        {
-          "question": "ETH Up or Down - 5 Min",
-          "category": "crypto",
-          "totalPool": 69.4348,
-          "betCount": 0,
-          "endTime": "2026-12-06T06:45:00.000Z"
+          "endTime": "2026-12-16T11:30:00.000Z"
         },
         {
           "question": "SOL Up or Down - 5 Min",
           "category": "crypto",
-          "totalPool": 53.7,
+          "totalPool": 50.4,
           "betCount": 0,
-          "endTime": "2026-12-06T06:45:00.000Z"
+          "endTime": "2026-12-16T11:30:00.000Z"
+        },
+        {
+          "question": "ETH Up or Down - 1 Hour",
+          "category": "crypto",
+          "totalPool": 49.8,
+          "betCount": 0,
+          "endTime": "2026-12-16T12:00:00.000Z"
+        },
+        {
+          "question": "SOL Up or Down - 15 Min",
+          "category": "crypto",
+          "totalPool": 46.92,
+          "betCount": 0,
+          "endTime": "2026-12-16T11:30:00.000Z"
         }
       ]
     },
