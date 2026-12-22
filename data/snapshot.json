@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-21T04:50:35.507Z",
+  "lastUpdated": "2026-12-22T06:04:52.808Z",
   "cantonCoinPriceUsd": null,
   "networkHealth": {
-    "totalTvlUsd": 19144.537499999995,
+    "totalTvlUsd": 25218.0524,
     "volume30dUsd": null,
     "featuredApps": null,
     "trackedApps": 5,
@@ -36,7 +36,7 @@
       "id": "tradecraft",
       "name": "Tradecraft",
       "dataAvailability": "error",
-      "error": "https://api.tradecraft.fi/v1/volume/CC/USDCx: 403 Forbidden"
+      "error": "https://api.tradecraft.fi/v1/pools: 403 Forbidden"
     },
     {
       "id": "unhedged",
@@ -45,74 +45,74 @@
       "appCategory": "Prediction Markets",
       "transparency": "transparent",
       "dataAvailability": "full",
-      "totalMarkets": 214038,
-      "activeMarkets": 80,
-      "endedMarkets": 4,
-      "resolvedMarkets": 213633,
-      "totalActivePoolUsd": 19144.537499999995,
+      "totalMarkets": 215769,
+      "activeMarkets": 84,
+      "endedMarkets": 1,
+      "resolvedMarkets": 215360,
+      "totalActivePoolUsd": 25218.0524,
       "totalActiveBets": 0,
       "categories": {
         "crypto": {
           "count": 12,
-          "poolUsd": 8.55,
+          "poolUsd": 513.6145,
           "bets": 0
         },
         "sports": {
-          "count": 55,
-          "poolUsd": 16304.428099999997,
+          "count": 61,
+          "poolUsd": 18340.716900000003,
+          "bets": 0
+        },
+        "esports": {
+          "count": 8,
+          "poolUsd": 1771.3537999999999,
           "bets": 0
         },
         "compute": {
           "count": 2,
-          "poolUsd": 0,
-          "bets": 0
-        },
-        "esports": {
-          "count": 10,
-          "poolUsd": 2831.5594,
+          "poolUsd": 3128.1711999999998,
           "bets": 0
         },
         "fandom": {
           "count": 1,
-          "poolUsd": 0,
+          "poolUsd": 1464.196,
           "bets": 0
         }
       },
       "topMarkets": [
         {
-          "question": "Cleveland Cavaliers vs New York Knicks",
-          "category": "sports",
-          "totalPool": 1121.7125,
+          "question": "Flopmark dense-BF16 index above $3.80 at 12:00 UTC on December 22, 2026?",
+          "category": "compute",
+          "totalPool": 1602.4248,
           "betCount": 0,
-          "endTime": "2026-12-21T23:00:00.000Z"
+          "endTime": "2026-12-22T12:00:00.000Z"
+        },
+        {
+          "question": "Flopmark dense-BF16 index above $3.90 at 12:00 UTC on December 25, 2026?",
+          "category": "compute",
+          "totalPool": 1525.7464,
+          "betCount": 0,
+          "endTime": "2026-12-25T12:00:00.000Z"
+        },
+        {
+          "question": "POKE20 Up or Down - Weekly",
+          "category": "fandom",
+          "totalPool": 1464.196,
+          "betCount": 0,
+          "endTime": "2026-12-25T12:00:00.000Z"
         },
         {
           "question": "Indianapolis Colts vs Cincinnati Bengals",
           "category": "sports",
-          "totalPool": 1105.195,
+          "totalPool": 1448.555,
           "betCount": 0,
           "endTime": "2026-12-26T20:30:00.000Z"
         },
         {
-          "question": "Los Angeles Clippers vs Indiana Pacers",
+          "question": "Washington Wizards vs Toronto Raptors",
           "category": "sports",
-          "totalPool": 1039.6566,
+          "totalPool": 1289.7612,
           "betCount": 0,
-          "endTime": "2026-12-21T02:00:00.000Z"
-        },
-        {
-          "question": "Charlotte Hornets vs Philadelphia 76ers",
-          "category": "sports",
-          "totalPool": 1019.483,
-          "betCount": 0,
-          "endTime": "2026-12-21T23:00:00.000Z"
-        },
-        {
-          "question": "Miami Heat vs Chicago Bulls",
-          "category": "sports",
-          "totalPool": 977.7006,
-          "betCount": 0,
-          "endTime": "2026-12-21T23:30:00.000Z"
+          "endTime": "2026-12-22T23:00:00.000Z"
         }
       ]
     },
