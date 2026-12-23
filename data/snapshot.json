@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-22T06:04:52.808Z",
+  "lastUpdated": "2026-12-23T05:28:49.880Z",
   "cantonCoinPriceUsd": null,
   "networkHealth": {
-    "totalTvlUsd": 25218.0524,
+    "totalTvlUsd": 30898.532400000004,
     "volume30dUsd": null,
     "featuredApps": null,
     "trackedApps": 5,
@@ -45,31 +45,31 @@
       "appCategory": "Prediction Markets",
       "transparency": "transparent",
       "dataAvailability": "full",
-      "totalMarkets": 215769,
-      "activeMarkets": 84,
-      "endedMarkets": 1,
-      "resolvedMarkets": 215360,
-      "totalActivePoolUsd": 25218.0524,
+      "totalMarkets": 217380,
+      "activeMarkets": 94,
+      "endedMarkets": 2,
+      "resolvedMarkets": 216956,
+      "totalActivePoolUsd": 30898.532400000004,
       "totalActiveBets": 0,
       "categories": {
         "crypto": {
           "count": 12,
-          "poolUsd": 513.6145,
+          "poolUsd": 1140.11,
           "bets": 0
         },
         "sports": {
-          "count": 61,
-          "poolUsd": 18340.716900000003,
-          "bets": 0
-        },
-        "esports": {
-          "count": 8,
-          "poolUsd": 1771.3537999999999,
+          "count": 74,
+          "poolUsd": 22518.9268,
           "bets": 0
         },
         "compute": {
           "count": 2,
-          "poolUsd": 3128.1711999999998,
+          "poolUsd": 2677.4678000000004,
+          "bets": 0
+        },
+        "esports": {
+          "count": 5,
+          "poolUsd": 3097.8318,
           "bets": 0
         },
         "fandom": {
@@ -80,18 +80,18 @@
       },
       "topMarkets": [
         {
-          "question": "Flopmark dense-BF16 index above $3.80 at 12:00 UTC on December 22, 2026?",
-          "category": "compute",
-          "totalPool": 1602.4248,
-          "betCount": 0,
-          "endTime": "2026-12-22T12:00:00.000Z"
-        },
-        {
           "question": "Flopmark dense-BF16 index above $3.90 at 12:00 UTC on December 25, 2026?",
           "category": "compute",
-          "totalPool": 1525.7464,
+          "totalPool": 2159.9054,
           "betCount": 0,
           "endTime": "2026-12-25T12:00:00.000Z"
+        },
+        {
+          "question": "Atlanta Hawks vs Detroit Pistons",
+          "category": "sports",
+          "totalPool": 1690.288,
+          "betCount": 0,
+          "endTime": "2026-12-23T23:00:00.000Z"
         },
         {
           "question": "POKE20 Up or Down - Weekly",
@@ -108,11 +108,11 @@
           "endTime": "2026-12-26T20:30:00.000Z"
         },
         {
-          "question": "Washington Wizards vs Toronto Raptors",
-          "category": "sports",
-          "totalPool": 1289.7612,
+          "question": "Fire Flux vs Navi Junior — Series Winner",
+          "category": "esports",
+          "totalPool": 1282.4201,
           "betCount": 0,
-          "endTime": "2026-12-22T23:00:00.000Z"
+          "endTime": "2026-12-23T08:55:00.000Z"
         }
       ]
     },
