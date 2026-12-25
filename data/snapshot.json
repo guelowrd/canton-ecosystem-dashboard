@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-24T05:31:58.707Z",
+  "lastUpdated": "2026-12-25T05:17:58.179Z",
   "cantonCoinPriceUsd": null,
   "networkHealth": {
-    "totalTvlUsd": 21005.6477,
+    "totalTvlUsd": 80956.33469999999,
     "volume30dUsd": null,
     "featuredApps": null,
     "trackedApps": 5,
@@ -36,7 +36,7 @@
       "id": "tradecraft",
       "name": "Tradecraft",
       "dataAvailability": "error",
-      "error": "https://api.tradecraft.fi/v1/volume/CC/CBTC: 403 Forbidden"
+      "error": "https://api.tradecraft.fi/v1/pools: 403 Forbidden"
     },
     {
       "id": "unhedged",
@@ -45,31 +45,31 @@
       "appCategory": "Prediction Markets",
       "transparency": "transparent",
       "dataAvailability": "full",
-      "totalMarkets": 219028,
-      "activeMarkets": 82,
-      "endedMarkets": 2,
-      "resolvedMarkets": 218620,
-      "totalActivePoolUsd": 21005.6477,
+      "totalMarkets": 220665,
+      "activeMarkets": 97,
+      "endedMarkets": 0,
+      "resolvedMarkets": 220244,
+      "totalActivePoolUsd": 80956.33469999999,
       "totalActiveBets": 0,
       "categories": {
         "crypto": {
           "count": 12,
-          "poolUsd": 963.4146000000001,
+          "poolUsd": 211.96999999999997,
           "bets": 0
         },
         "sports": {
-          "count": 66,
-          "poolUsd": 13389.3808,
+          "count": 76,
+          "poolUsd": 68884.71389999999,
+          "bets": 0
+        },
+        "esports": {
+          "count": 6,
+          "poolUsd": 2153.9042,
           "bets": 0
         },
         "compute": {
           "count": 2,
-          "poolUsd": 4199.9425,
-          "bets": 0
-        },
-        "esports": {
-          "count": 1,
-          "poolUsd": 988.7138,
+          "poolUsd": 8241.5506,
           "bets": 0
         },
         "fandom": {
@@ -80,39 +80,39 @@
       },
       "topMarkets": [
         {
+          "question": "Flopmark dense-BF16 index above $3.80 at 12:00 UTC on December 25, 2026?",
+          "category": "compute",
+          "totalPool": 4285.4856,
+          "betCount": 0,
+          "endTime": "2026-12-25T12:00:00.000Z"
+        },
+        {
           "question": "Flopmark dense-BF16 index above $3.90 at 12:00 UTC on December 25, 2026?",
           "category": "compute",
-          "totalPool": 3432.2125,
+          "totalPool": 3956.065,
           "betCount": 0,
           "endTime": "2026-12-25T12:00:00.000Z"
         },
         {
           "question": "Indianapolis Colts vs Cincinnati Bengals",
           "category": "sports",
-          "totalPool": 1534.395,
+          "totalPool": 3418.2458,
           "betCount": 0,
           "endTime": "2026-12-26T20:30:00.000Z"
         },
         {
-          "question": "POKE20 Up or Down - Weekly",
-          "category": "fandom",
-          "totalPool": 1464.196,
+          "question": "Los Angeles Lakers vs Philadelphia 76ers",
+          "category": "sports",
+          "totalPool": 3154.9285,
           "betCount": 0,
-          "endTime": "2026-12-25T12:00:00.000Z"
+          "endTime": "2026-12-25T21:00:00.000Z"
         },
         {
-          "question": "Seattle Seahawks vs Los Angeles Rams",
+          "question": "Atlanta Hawks vs Charlotte Hornets",
           "category": "sports",
-          "totalPool": 1328.069,
+          "totalPool": 3015.3345,
           "betCount": 0,
-          "endTime": "2026-12-26T00:15:00.000Z"
-        },
-        {
-          "question": "Miami Dolphins vs Los Angeles Chargers",
-          "category": "sports",
-          "totalPool": 1242.4096,
-          "betCount": 0,
-          "endTime": "2026-12-27T17:00:00.000Z"
+          "endTime": "2026-12-26T19:30:00.000Z"
         }
       ]
     },
