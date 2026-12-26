@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-25T05:17:58.179Z",
+  "lastUpdated": "2026-12-26T05:16:01.709Z",
   "cantonCoinPriceUsd": null,
   "networkHealth": {
-    "totalTvlUsd": 80956.33469999999,
+    "totalTvlUsd": 64920.1197,
     "volume30dUsd": null,
     "featuredApps": null,
     "trackedApps": 5,
@@ -45,72 +45,72 @@
       "appCategory": "Prediction Markets",
       "transparency": "transparent",
       "dataAvailability": "full",
-      "totalMarkets": 220665,
-      "activeMarkets": 97,
-      "endedMarkets": 0,
-      "resolvedMarkets": 220244,
-      "totalActivePoolUsd": 80956.33469999999,
+      "totalMarkets": 222310,
+      "activeMarkets": 96,
+      "endedMarkets": 1,
+      "resolvedMarkets": 221889,
+      "totalActivePoolUsd": 64920.1197,
       "totalActiveBets": 0,
       "categories": {
         "crypto": {
           "count": 12,
-          "poolUsd": 211.96999999999997,
+          "poolUsd": 7.51,
           "bets": 0
         },
         "sports": {
           "count": 76,
-          "poolUsd": 68884.71389999999,
+          "poolUsd": 63265.613900000004,
           "bets": 0
         },
         "esports": {
-          "count": 6,
-          "poolUsd": 2153.9042,
+          "count": 5,
+          "poolUsd": 1646.9958000000001,
           "bets": 0
         },
         "compute": {
           "count": 2,
-          "poolUsd": 8241.5506,
+          "poolUsd": 0,
           "bets": 0
         },
         "fandom": {
           "count": 1,
-          "poolUsd": 1464.196,
+          "poolUsd": 0,
           "bets": 0
         }
       },
       "topMarkets": [
         {
-          "question": "Flopmark dense-BF16 index above $3.80 at 12:00 UTC on December 25, 2026?",
-          "category": "compute",
-          "totalPool": 4285.4856,
-          "betCount": 0,
-          "endTime": "2026-12-25T12:00:00.000Z"
-        },
-        {
-          "question": "Flopmark dense-BF16 index above $3.90 at 12:00 UTC on December 25, 2026?",
-          "category": "compute",
-          "totalPool": 3956.065,
-          "betCount": 0,
-          "endTime": "2026-12-25T12:00:00.000Z"
-        },
-        {
           "question": "Indianapolis Colts vs Cincinnati Bengals",
           "category": "sports",
-          "totalPool": 3418.2458,
+          "totalPool": 4652.4752,
           "betCount": 0,
           "endTime": "2026-12-26T20:30:00.000Z"
         },
         {
-          "question": "Los Angeles Lakers vs Philadelphia 76ers",
+          "question": "Minnesota Vikings vs Washington Commanders",
           "category": "sports",
-          "totalPool": 3154.9285,
+          "totalPool": 3583.7742,
           "betCount": 0,
-          "endTime": "2026-12-25T21:00:00.000Z"
+          "endTime": "2026-12-27T00:00:00.000Z"
+        },
+        {
+          "question": "Atlanta Falcons vs Tampa Bay Buccaneers",
+          "category": "sports",
+          "totalPool": 3504.2382,
+          "betCount": 0,
+          "endTime": "2026-12-27T17:00:00.000Z"
+        },
+        {
+          "question": "Miami Dolphins vs Los Angeles Chargers",
+          "category": "sports",
+          "totalPool": 3456.36,
+          "betCount": 0,
+          "endTime": "2026-12-27T17:00:00.000Z"
         },
         {
           "question": "Atlanta Hawks vs Charlotte Hornets",
           "category": "sports",
-          "totalPool": 3015.3345,
+          "totalPool": 3438.4775,
           "betCount": 0,
           "endTime": "2026-12-26T19:30:00.000Z"
         }

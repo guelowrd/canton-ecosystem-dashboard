@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-16T11:27:38.321Z",
+  "lastUpdated": "2026-12-26T05:16:01.709Z",
   "cantonCoinPriceUsd": null,
   "networkHealth": {
-    "totalTvlUsd": 587.9827,
+    "totalTvlUsd": 64920.1197,
     "volume30dUsd": null,
     "featuredApps": null,
     "trackedApps": 5,
@@ -36,7 +36,7 @@
       "id": "tradecraft",
       "name": "Tradecraft",
       "dataAvailability": "error",
-      "error": "https://api.tradecraft.fi/v1/volume/CC/USDCx: 403 Forbidden"
+      "error": "https://api.tradecraft.fi/v1/pools: 403 Forbidden"
     },
     {
       "id": "unhedged",
@@ -45,29 +45,34 @@
       "appCategory": "Prediction Markets",
       "transparency": "transparent",
       "dataAvailability": "full",
-      "totalMarkets": 206209,
-      "activeMarkets": 136,
+      "totalMarkets": 222310,
+      "activeMarkets": 96,
       "endedMarkets": 1,
-      "resolvedMarkets": 205772,
-      "totalActivePoolUsd": 587.9827,
+      "resolvedMarkets": 221889,
+      "totalActivePoolUsd": 64920.1197,
       "totalActiveBets": 0,
       "categories": {
         "crypto": {
           "count": 12,
-          "poolUsd": 563.48,
-          "bets": 0
-        },
-        "esports": {
-          "count": 50,
-          "poolUsd": 24.502699999999997,
+          "poolUsd": 7.51,
           "bets": 0
         },
         "sports": {
-          "count": 37,
-          "poolUsd": 0,
+          "count": 76,
+          "poolUsd": 63265.613900000004,
+          "bets": 0
+        },
+        "esports": {
+          "count": 5,
+          "poolUsd": 1646.9958000000001,
           "bets": 0
         },
         "compute": {
+          "count": 2,
+          "poolUsd": 0,
+          "bets": 0
+        },
+        "fandom": {
           "count": 1,
           "poolUsd": 0,
           "bets": 0
@@ -75,39 +80,39 @@
       },
       "topMarkets": [
         {
-          "question": "BTC Up or Down - 15 Min",
-          "category": "crypto",
-          "totalPool": 114.2,
+          "question": "Indianapolis Colts vs Cincinnati Bengals",
+          "category": "sports",
+          "totalPool": 4652.4752,
           "betCount": 0,
-          "endTime": "2026-12-16T11:30:00.000Z"
+          "endTime": "2026-12-26T20:30:00.000Z"
         },
         {
-          "question": "BTC Up or Down - 5 Min",
-          "category": "crypto",
-          "totalPool": 82.05,
+          "question": "Minnesota Vikings vs Washington Commanders",
+          "category": "sports",
+          "totalPool": 3583.7742,
           "betCount": 0,
-          "endTime": "2026-12-16T11:30:00.000Z"
+          "endTime": "2026-12-27T00:00:00.000Z"
         },
         {
-          "question": "SOL Up or Down - 5 Min",
-          "category": "crypto",
-          "totalPool": 50.4,
+          "question": "Atlanta Falcons vs Tampa Bay Buccaneers",
+          "category": "sports",
+          "totalPool": 3504.2382,
           "betCount": 0,
-          "endTime": "2026-12-16T11:30:00.000Z"
+          "endTime": "2026-12-27T17:00:00.000Z"
         },
         {
-          "question": "ETH Up or Down - 1 Hour",
-          "category": "crypto",
-          "totalPool": 49.8,
+          "question": "Miami Dolphins vs Los Angeles Chargers",
+          "category": "sports",
+          "totalPool": 3456.36,
           "betCount": 0,
-          "endTime": "2026-12-16T12:00:00.000Z"
+          "endTime": "2026-12-27T17:00:00.000Z"
         },
         {
-          "question": "SOL Up or Down - 15 Min",
-          "category": "crypto",
-          "totalPool": 46.92,
+          "question": "Atlanta Hawks vs Charlotte Hornets",
+          "category": "sports",
+          "totalPool": 3438.4775,
           "betCount": 0,
-          "endTime": "2026-12-16T11:30:00.000Z"
+          "endTime": "2026-12-26T19:30:00.000Z"
         }
       ]
     },
